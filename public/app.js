@@ -247,7 +247,7 @@ $('reset').addEventListener('click', () => {
 $('play').addEventListener('click', () => {
   if (playing) { stop(); return; }
   playing = true; previousTime = null;
-  $('play').textContent = 'Ⅱ Pause phase sweep'; $('play').setAttribute('aria-pressed', 'true');
+  $('play').textContent = '⏸ Pause phase sweep'; $('play').setAttribute('aria-pressed', 'true');
   const tick = time => {
     if (!playing) return;
     if (previousTime !== null) settings[mode].phi = (settings[mode].phi + Math.min(100, time - previousTime) * TAU / 12000) % TAU;
